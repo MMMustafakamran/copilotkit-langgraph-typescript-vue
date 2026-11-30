@@ -1,0 +1,12 @@
+{
+  "node_version": "20",
+  "dependencies": [".."],
+  "graphs": {
+    "gen_ui_tool_based": "../src/showcase/gen-ui-tool-based.ts:graph",
+    "tool_rendering": "../src/vue/tool-rendering.ts:graph",
+    "mcp_apps": "../src/showcase/mcp-apps.ts:graph",
+    "shared_state_read_write": "../src/showcase/shared-state-read-write.ts:graph",
+    "shared_state_streaming": "../src/showcase/shared-state-streaming.ts:graph"
+  },
+  "env": "../.env"
+}

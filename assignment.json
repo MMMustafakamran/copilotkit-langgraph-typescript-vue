@@ -1,0 +1,574 @@
+{
+ "framework": "LangGraph (TypeScript)",
+ "ui": "vue",
+ "repo": "copilotkit-langgraph-typescript-vue",
+ "docBase": "https://docs.copilotkit.ai/vue/langgraph-typescript/",
+ "versions": {},
+ "testedContext": {
+  "os": "Microsoft Windows 11 Pro",
+  "packageManager": "npm 11 (Node 26.7.0)"
+ },
+ "pages": [
+  {
+   "id": "quickstart",
+   "label": "Quickstart",
+   "kind": "quickstart",
+   "group": null,
+   "child": false,
+   "docPath": "",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    1
+   ],
+   "notes": [
+    "Issue: runtime is a BuiltInAgent server.ts; no LangGraph agent is connected."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "prebuilt-components",
+   "label": "Prebuilt Components",
+   "kind": "guide",
+   "group": "Basics > Chat",
+   "child": true,
+   "docPath": "prebuilt-components",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    4,
+    5,
+    7
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-02-PrebuiltComponents",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "slots",
+   "label": "Slots (Subcomponents)",
+   "kind": "guide",
+   "group": "Basics > Chat > Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/slots",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    8
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-03-Slots",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "headless-ui",
+   "label": "Fully Headless UI",
+   "kind": "guide",
+   "group": "Basics > Chat > Custom Look and Feel",
+   "child": true,
+   "docPath": "custom-look-and-feel/headless-ui",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    5
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-04-HeadlessUi",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "threads-drawer",
+   "label": "Threads Drawer",
+   "kind": "guide",
+   "group": "Basics > Threads",
+   "child": true,
+   "docPath": "prebuilt-components/copilot-threads-drawer",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    5
+   ],
+   "notes": [
+    "Note: needs a CopilotKit Intelligence key."
+   ],
+   "links": [
+    {
+     "clip": "LGT-vue-05-ThreadsDrawer",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "headless-threads",
+   "label": "Headless Threads",
+   "kind": "guide",
+   "group": "Basics > Threads",
+   "child": true,
+   "docPath": "headless-threads",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    6
+   ],
+   "notes": [
+    "Note: needs a CopilotKit Intelligence key."
+   ],
+   "links": [
+    {
+     "clip": "LGT-vue-06-HeadlessThreads",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "frontend-tools",
+   "label": "Frontend Tools",
+   "kind": "guide",
+   "group": "Basics",
+   "child": false,
+   "docPath": "frontend-tools",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    2
+   ],
+   "notes": [
+    "Issue: no backend code; the quickstart agent never binds the frontend tool."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "tool-based",
+   "label": "Components as Tools",
+   "kind": "guide",
+   "group": "Generative UI > Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-based",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    10,
+    11
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-08-ToolBased",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "tool-rendering",
+   "label": "Tool Call Rendering",
+   "kind": "guide",
+   "group": "Generative UI > Controlled",
+   "child": true,
+   "docPath": "generative-ui/tool-rendering",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    12,
+    13
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-09-ToolRendering",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "state-rendering",
+   "label": "State Rendering",
+   "kind": "guide",
+   "group": "Generative UI > Controlled",
+   "child": true,
+   "docPath": "generative-ui/state-rendering",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    15
+   ],
+   "notes": [
+    "Issue: only agent fragments, and they write state.document, which the progress panel never reads."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "mcp-apps",
+   "label": "MCP Apps",
+   "kind": "guide",
+   "group": "Generative UI > Open-ended",
+   "child": true,
+   "docPath": "generative-ui/mcp-apps",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    14
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-11-McpApps",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "shared-state",
+   "label": "Shared State",
+   "kind": "guide",
+   "group": "Interactivity > Shared state",
+   "child": true,
+   "docPath": "shared-state",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    17
+   ],
+   "notes": [
+    "Issue: only the agent's state annotation is shown; no graph, set_notes tool or \"workspace\" agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "shared-state-rendering",
+   "label": "Render agent state in your app",
+   "kind": "guide",
+   "group": "Interactivity > Shared state",
+   "child": true,
+   "docPath": "shared-state/rendering-in-app",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    16
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-13-SharedStateRendering",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "shared-state-streaming",
+   "label": "State Streaming",
+   "kind": "guide",
+   "group": "Interactivity > Shared state",
+   "child": true,
+   "docPath": "shared-state/streaming",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    18
+   ],
+   "notes": [
+    "Issue: backend is one copilotkitCustomizeConfig fragment; no state, tool, graph or \"writer\" agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "shared-state-readonly",
+   "label": "Agent Read-Only Context",
+   "kind": "guide",
+   "group": "Interactivity > Shared state",
+   "child": true,
+   "docPath": "shared-state/agent-readonly",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    19
+   ],
+   "notes": [
+    "Issue: no LangGraph TS way to read useAgentContext is shown; the agent can't see the context."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "hitl",
+   "label": "HITL Overview",
+   "kind": "guide",
+   "group": "Interactivity > Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    20
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-16-HumanInTheLoop",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "use-interrupt",
+   "label": "Pausing the Agent for Input",
+   "kind": "guide",
+   "group": "Interactivity > Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/useInterrupt",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    21
+   ],
+   "notes": [
+    "Issue: backend shows only frontend-tools.ts, no agent calling interrupt(); the picker never appears."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "headless-interrupts",
+   "label": "Headless Interrupts",
+   "kind": "guide",
+   "group": "Interactivity > Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/headless",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    22
+   ],
+   "notes": [
+    "Issue: no interrupting agent given; Start never brings up Approve/Cancel."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "governed-actions",
+   "label": "Governed Action Approval UI",
+   "kind": "guide",
+   "group": "Interactivity > Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "⚠️",
+   "findings": [
+    23
+   ],
+   "notes": [
+    "Issue: page gives no agent; the tool-call approval card works only on a stand-in agent."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "governed-actions-interrupt",
+   "label": "Governed Action Approval UI (useInterrupt)",
+   "kind": "guide",
+   "group": "Interactivity > Human-in-the-loop",
+   "child": true,
+   "docPath": "human-in-the-loop/governed-actions",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    24
+   ],
+   "notes": [
+    "Issue: no agent that emits the governed-action interrupt; the approval card never renders."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "webmcp",
+   "label": "WebMCP",
+   "kind": "guide",
+   "group": "Interactivity",
+   "child": false,
+   "docPath": "webmcp",
+   "reachable": "sidebar",
+   "status": "✅",
+   "findings": [
+    25
+   ],
+   "notes": [],
+   "links": [
+    {
+     "clip": "LGT-vue-21-WebMcp",
+     "loom": null
+    }
+   ],
+   "probed": false
+  },
+  {
+   "id": "agent-app-context",
+   "label": "Readables",
+   "kind": "guide",
+   "group": "Agent capabilities > LangGraph (TypeScript)",
+   "child": true,
+   "docPath": "agent-app-context",
+   "reachable": "sidebar",
+   "status": "–",
+   "findings": [],
+   "notes": [
+    "Parent row: the page's two variants are the rows below."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agent-app-context-impl-graph",
+   "label": "Readables (custom graph)",
+   "kind": "guide",
+   "group": "Agent capabilities > LangGraph (TypeScript)",
+   "child": true,
+   "docPath": "agent-app-context?impl=graph",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    27,
+    28
+   ],
+   "notes": [
+    "Issue: frontend code is React/Next.js only (YourComponent.tsx), no Vue."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agent-app-context-impl-prebuilt",
+   "label": "Readables (prebuilt agent)",
+   "kind": "guide",
+   "group": "Agent capabilities > LangGraph (TypeScript)",
+   "child": true,
+   "docPath": "agent-app-context?impl=prebuilt",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    27
+   ],
+   "notes": [
+    "Issue: frontend code is React/Next.js only (YourComponent.tsx), no Vue."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "configurable",
+   "label": "Configurable",
+   "kind": "guide",
+   "group": "Agent capabilities > LangGraph (TypeScript)",
+   "child": true,
+   "docPath": "configurable",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    29
+   ],
+   "notes": [
+    "Issue: no frontend code; the TS tab is only a 4-line graph.invoke fragment."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "subgraphs",
+   "label": "Subgraphs",
+   "kind": "guide",
+   "group": "Agent capabilities > LangGraph (TypeScript)",
+   "child": true,
+   "docPath": "subgraphs",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    30
+   ],
+   "notes": [
+    "Issue: \"subscribe to the agent state\" has no snippet; the demo is a Next.js app."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "guardrails",
+   "label": "Guardrails & DLP",
+   "kind": "guide",
+   "group": "Agent capabilities > LangGraph (TypeScript)",
+   "child": true,
+   "docPath": "guardrails",
+   "reachable": "sidebar",
+   "status": "N/A",
+   "findings": [],
+   "notes": [
+    "The code is written only in Python."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "subagents",
+   "label": "Sub-agents",
+   "kind": "guide",
+   "group": "Agent capabilities",
+   "child": false,
+   "docPath": "multi-agent/subagents",
+   "reachable": "sidebar",
+   "status": "❌",
+   "findings": [
+    26
+   ],
+   "notes": [
+    "Issue: the delegation log has no Vue code; the frontend is a Next.js app only."
+   ],
+   "links": [],
+   "probed": false
+  },
+  {
+   "id": "agent-config",
+   "label": "Agent Config",
+   "kind": "guide",
+   "group": null,
+   "child": false,
+   "docPath": "agent-config",
+   "reachable": "in-content",
+   "status": "❌",
+   "findings": [
+    3
+   ],
+   "notes": [
+    "Issue: no Vue frontend code; the only frontend is the React demo's Code tab."
+   ],
+   "links": [],
+   "probed": false,
+   "linkedFrom": "configurable"
+  }
+ ]
+}

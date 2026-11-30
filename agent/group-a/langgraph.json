@@ -1,0 +1,9 @@
+{
+  "node_version": "20",
+  "dependencies": [".."],
+  "graphs": {
+    "frontend_tools": "../src/showcase/frontend-tools.ts:graph",
+    "agent_config_agent": "../src/showcase/agent-config.ts:graph"
+  },
+  "env": "../.env"
+}
