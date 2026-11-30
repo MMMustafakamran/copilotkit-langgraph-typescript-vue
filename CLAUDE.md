@@ -20,17 +20,17 @@ Every clip is watched by a person before it is uploaded. Never review, score or 
 
 - Ports (never 3000 / 8000):
   - **5160**: frontend (Vite)
-  - **8510**: runtime (my-copilot-app/server.openai.ts, one runtime per path prefix)
-  - **8511**: agent for the guide pages (backend/main.py)
-  - **8512**: page agents: chat (backend/pages_chat.py)
-  - **8514**: page agents: generative UI (backend/genui/app.py)
-  - **8515**: the Vue quickstart's own server.ts (quickstart route only)
-  - **8516**: page agents: shared state, HITL, sub-agents (backend/interact/app.py)
+  - **8510**: runtime (my-copilot-app/server.langgraph.ts, one CopilotRuntime per path prefix, LangGraphAgents)
+  - **8511**: quickstart agent (agent/, LangGraph CLI, graph sample_agent)
+  - **8512**: page agents group A (agent/group-a, LangGraph CLI: frontend tools, agent config)
+  - **8513**: page agents group B (agent/group-b, LangGraph CLI: generative UI, shared state)
+  - **8514**: page agents group C (agent/group-c, LangGraph CLI: HITL, WebMCP, sub-agents, LangGraph pages)
+  - **8515**: the Vue quickstart's own server.ts (BuiltInAgent, quickstart route only)
 - Keys: `OPENAI_API_KEY`, `CPK_INTELLIGENCE_API_KEY`. Names in `.env.example`; values in gitignored env files locally and GitHub secrets in CI. Never print or commit them.
-- The doc's ports 5173 / 8200 / 8000 are overridden. Page agents take 8132–8139; the runtime is one CopilotRuntime per path prefix (`/<page>/api/copilotkit`).
-- The Vue quickstart has no Vue steps or Python agent (FINDINGS #1): the runtime's `HttpAgent`s (`default`, `openai_agent`) and the agents behind them are harness wiring; the finding stands.
-- Env files: `backend/.env` (`OPENAI_API_KEY`), `my-copilot-app/.env.intelligence` (`CPK_INTELLIGENCE_API_KEY`).
-- `vite` dev never type-checks: `vue-tsc` / `vite build` errors are build-only findings.
+- The doc's ports 5173 / 8200 / 8123 are overridden (PORT, --port). The runtime is one CopilotRuntime per path prefix (`/<page>/api/copilotkit`), agents via my-copilot-app/harness.agents.ts.
+- The Vue quickstart gives only a BuiltInAgent server.ts: the LangGraphAgents and the quickstart sample_agent behind them are harness wiring.
+- Env files: `agent/.env` (`OPENAI_API_KEY`, read by every langgraph.json and the quickstart server.ts), `my-copilot-app/.env.intelligence` (`CPK_INTELLIGENCE_API_KEY`).
+- The LangGraph CLI binds localhost (::1): clients use localhost, never 127.0.0.1. `vite` dev never type-checks: `vue-tsc` / `vite build` errors are build-only findings.
 - Start everything: `bash start-all.sh`. Recorder: `autorecorder/` (`npm run record -- --pages=<id>`, `doctor`); `autorecorder/core/` is generated, never edited here.
 - `assignment.json` is the single record per page: status, findings, and for a working page its clip.
 
